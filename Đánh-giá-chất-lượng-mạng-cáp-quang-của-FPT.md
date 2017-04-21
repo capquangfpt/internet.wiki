@@ -22,7 +22,7 @@ Nhược điểm:
 * Hệ thống cơ sở hạ tầng mạng mới chỉ được xây dựng ở các thành phố lớn. Đối với các khu vực vùng sâu, vùng xa…FPT Telecom sẽ hoàn thành hạ tầng trong những năm tiếp theo.
 * Khi xảy ra sự cố về dây cáp đường truyền sẽ khó khắc phục hơn vì dây cáp quang được làm từ tinh thể thủy tinh nên rất khó để hàn, nối.
 
-# Một số đánh giá cáp quang FPT của khách hàng
+## Một số đánh giá cáp quang FPT của khách hàng
 
 * _Anh Phong Thanh_: “Gia đình tôi đã sử dụng mạng cáp quang từ năm 2014 và nhận thấy rằng đường truyền cáp quang FPT rất ổn định, có thể truy cập internet nước ngoài một cách nhanh chóng đồng thời khi gặp sự cố về đường truyền mạng chỉ cần liên hệ tới tổng đài sẽ được nhân viên kỹ thuật tới để khắc phục nhanh chóng”.
 
