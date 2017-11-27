@@ -5,7 +5,7 @@ Bài viết _**Đánh giá chất lượng mạng cáp quang của FPT**_. Inter
 ## Đánh giá chất lượng cáp quang FPT của nhà mạng FPT Telecom
 FPT Telecom là nhà mạng đi tiên phong trong trong lĩnh vực cáp quang hóa toàn bộ hệ thống đường truyền mạng internet từ cáp đồng ADSL truyền thống sang cáp quang FTTH với tốc độ nhanh và đường truyền ổn định hơn. Sau khi chuyển đổi hệ thống mới người dùng đã có một số đánh giá mạng cáp quang FPT như sau:
 
---->>> Xem **[Các gói cước internet cáp quang FPT](https://github.com/capquangfpt/internet/wiki/Các-gói-cước-cáp-quang-FPT-cho-tiệm-internet)** cho quán Game
+--->>> Click để Xem Các **[gói cước cáp quang fpt](https://www.linkedin.com/pulse/bang-gia-cac-goi-cuoc-cap-quang-fpt-huy-duong/)**
 
 Ưu điểm:
 
