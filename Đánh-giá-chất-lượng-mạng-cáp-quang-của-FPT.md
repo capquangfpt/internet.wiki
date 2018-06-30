@@ -5,7 +5,7 @@ Bài viết _**Đánh giá chất lượng mạng cáp quang của FPT**_. Inter
 ## Đánh giá chất lượng cáp quang FPT của nhà mạng FPT Telecom
 FPT Telecom là nhà mạng đi tiên phong trong trong lĩnh vực cáp quang hóa toàn bộ hệ thống đường truyền mạng internet từ cáp đồng ADSL truyền thống sang cáp quang FTTH với tốc độ nhanh và đường truyền ổn định hơn. Sau khi chuyển đổi hệ thống mới người dùng đã có một số đánh giá mạng cáp quang FPT như sau:
 
---->>> Click để Xem Các **[gói cước cáp quang fpt](https://www.linkedin.com/pulse/bang-gia-cac-goi-cuoc-cap-quang-fpt-huy-duong/)**
+--->>> Click để Xem **[Những điều Cần Biết khi đăng ký Lắp mạng FPT](https://github.com/kingfpt/FPT-Telecom/issues/2)**
 
 Ưu điểm:
 
@@ -16,7 +16,7 @@ FPT Telecom là nhà mạng đi tiên phong trong trong lĩnh vực cáp quang h
 * Mạng có tính bảo mật cao, đảm bảo an toàn thông tin người dùng và không bị chặn địa chỉ IP truy cập.
 * Giá thành phù hợp với chất lượng sử dụng và có thể nói là khá rẻ so với các nhà cung cấp khác.
 
---->>>Xem khuyến mại lắp **[Cáp quang FPT](https://fpttelecom.com/lap-dat-cap-quang-fpt/)** mới nhất
+--->>> Click ngay để xem **[Khuyến mại Lắp mạng cáp quang FPT mới nhất 2018](https://kingfpt.com/cap-quang-fpt/)**
 
 Nhược điểm:
 
@@ -32,5 +32,5 @@ Nhược điểm:
 
 ![Danh gia cap quang fpt co tot khong](https://s-media-cache-ak0.pinimg.com/originals/fe/80/85/fe80850445f3c83f2c62867efd0e9523.png)
 
-Như vậy, thông qua những **đánh giá cáp quang FPT** mà chúng tôi đã chia sẻ phía trên chắc hẳn những khách hàng đang băn khoăn trong việc lựa chọn đơn vị cung cấp dịch vụ internet đã có cho mình sự lựa chọn rồi đúng không nào. Liên hệ **[lắp mạng fpt](https://www.linkedin.com/pulse/dang-ky-lap-dat-mang-fpt-huy-duong/)** ngay qua số điện thoại **0902 442 656** hoặc tổng đài **04 3991 6268**
+Như vậy, thông qua những **đánh giá cáp quang FPT** mà chúng tôi đã chia sẻ phía trên chắc hẳn những khách hàng đang băn khoăn trong việc lựa chọn đơn vị cung cấp dịch vụ internet đã có cho mình sự lựa chọn rồi đúng không nào. Liên hệ lắp mạng cáp quang FPT ngay qua số điện thoại **0902 442 656** hoặc tổng đài **04 3991 6268**
 
